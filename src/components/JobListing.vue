@@ -29,7 +29,7 @@ const toggleFullDescription = () => {
         <h3 class="text-xl font-bold">{{ job.title }}</h3>
       </div>
 
-      <div class="mb-5">
+      <div class="mb-5 break-words">
         <div>
           {{ truncatedDescription }}
         </div>
